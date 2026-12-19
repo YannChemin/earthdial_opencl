@@ -1,0 +1,19 @@
+#!/bin/sh
+# Build a program with find_package(edcl) and run it.
+# SPDX-License-Identifier: Unlicense
+set -e
+cd "$AUTOPKGTEST_TMP"
+cat > t.c <<'C'
+#include <edcl.h>
+int main(void) { return edcl_abi_version() == EDCL_ABI_VERSION ? 0 : 1; }
+C
+cat > CMakeLists.txt <<'M'
+cmake_minimum_required(VERSION 3.16)
+project(t C)
+find_package(edcl 0.1 REQUIRED)
+add_executable(t t.c)
+target_link_libraries(t edcl::edcl)
+M
+cmake -S . -B b
+cmake --build b
+./b/t

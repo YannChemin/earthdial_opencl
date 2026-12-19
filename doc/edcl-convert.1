@@ -1,0 +1,40 @@
+.\" SPDX-License-Identifier: Unlicense
+.TH EDCL-CONVERT 1 "December 2026" "edcl 0.1.0" "User Commands"
+.SH NAME
+edcl\-convert \- reference converter of EarthDial checkpoints to .edcl files
+.SH SYNOPSIS
+.B edcl\-convert
+[\fB\-\-weights\fR \fBq8\fR|\fBq4\fR|\fBbf16\fR] [\fB\-q\fR] \fIsrc_dir\fR \fIout.edcl\fR
+.SH DESCRIPTION
+.B edcl\-convert
+converts a Hugging Face EarthDial directory (safetensors shards,
+\fIconfig.json\fR, \fIadded_tokens.json\fR, \fItokenizer.model\fR) into the
+single \fB.edcl\fR file that
+.BR libedcl (3)
+loads. It is the numpy reference implementation of the conversion that
+the library performs in C on the first run
+(\fBedcl convert\fR); the test suite checks that both write identical
+tensor data.
+.PP
+The file holds the magic \fBEDCL0001\fR, a little-endian 64-bit header
+length, a JSON header (configurations, tokenizer, tensor table) and
+256-byte aligned tensor blobs. Transformations: the vision LayerScale
+vectors are folded into the attention projection and second MLP layer;
+the patch embedding is stored as a 2D matrix; the fused gate/up rows of
+the language model are interleaved by fours. Language model matrices are
+stored in Q8_0 or Q4_0 (blocks of 32 with a half scale) or bfloat16; the
+token embedding in bfloat16; vision and projector matrices in bfloat16
+(single precision in the \fBbf16\fR file, which then keeps the exact
+original values); vectors in single precision.
+.SH OPTIONS
+.TP
+\fB\-\-weights\fR \fIW\fR
+\fBq8\fR (default), \fBq4\fR or \fBbf16\fR.
+.TP
+\fB\-q\fR, \fB\-\-quiet\fR
+No progress lines.
+.SH SEE ALSO
+.BR edcl (1),
+.BR libedcl (3)
+.SH AUTHORS
+Yann Chemin.

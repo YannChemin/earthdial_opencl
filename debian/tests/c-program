@@ -1,0 +1,34 @@
+#!/bin/sh
+# Build a C program against libedcl-dev with pkg-config and run it.
+# SPDX-License-Identifier: Unlicense
+set -e
+cd "$AUTOPKGTEST_TMP"
+cat > t.c <<'C'
+#include <stdio.h>
+#include <string.h>
+#include <edcl.h>
+
+int main(void)
+{
+    char err[256];
+    edcl_ctx_options o;
+    edcl_ctx *c;
+
+    if (edcl_abi_version() != EDCL_ABI_VERSION ||
+        strcmp(edcl_version(), EDCL_VERSION))
+        return 1;
+    edcl_ctx_options_default(&o);
+    o.device = "pocl";
+    o.metamonitor = 0;
+    if (!(c = edcl_ctx_create(&o, err, sizeof(err)))) {
+        fprintf(stderr, "%s\n", err);
+        return 1;
+    }
+    printf("%s (%s)\n", edcl_ctx_device_name(c),
+           edcl_profile_name(edcl_ctx_profile(c)));
+    edcl_ctx_destroy(c);
+    return 0;
+}
+C
+gcc -Wall -Werror -o t t.c $(pkg-config --cflags --libs edcl)
+./t

@@ -1,0 +1,330 @@
+{"text": "", "ids": [1], "decoded": ""}
+{"text": " ", "ids": [1, 259], "decoded": " "}
+{"text": "  ", "ids": [1, 1678], "decoded": "  "}
+{"text": "a", "ids": [1, 263], "decoded": "a"}
+{"text": " a", "ids": [1, 29871, 263], "decoded": " a"}
+{"text": "a ", "ids": [1, 263, 29871], "decoded": "a "}
+{"text": "  leading", "ids": [1, 259, 8236], "decoded": "  leading"}
+{"text": "trailing  ", "ids": [1, 25053, 259], "decoded": "trailing  "}
+{"text": "Hello world", "ids": [1, 15043, 3186], "decoded": "Hello world"}
+{"text": "Hello  world", "ids": [1, 15043, 29871, 3186], "decoded": "Hello  world"}
+{"text": "Hello\tworld", "ids": [1, 15043, 12, 11526], "decoded": "Hello\tworld"}
+{"text": "Hello\nworld", "ids": [1, 15043, 13, 11526], "decoded": "Hello\nworld"}
+{"text": "Hello\n\nworld\n", "ids": [1, 15043, 13, 13, 11526, 13], "decoded": "Hello\n\nworld\n"}
+{"text": "\n", "ids": [1, 29871, 13], "decoded": "\n"}
+{"text": "\n\n", "ids": [1, 29871, 13, 13], "decoded": "\n\n"}
+{"text": "\t", "ids": [1, 29871, 12], "decoded": "\t"}
+{"text": "\r\n", "ids": [1, 6756, 13], "decoded": "\r\n"}
+{"text": "Describe the image.", "ids": [1, 20355, 915, 278, 1967, 29889], "decoded": "Describe the image."}
+{"text": "What is in this image?", "ids": [1, 1724, 338, 297, 445, 1967, 29973], "decoded": "What is in this image?"}
+{"text": "Is there a river in the image? Answer yes or no.", "ids": [1, 1317, 727, 263, 8580, 297, 278, 1967, 29973, 673, 4874, 470, 694, 29889], "decoded": "Is there a river in the image? Answer yes or no."}
+{"text": "Classify the image into one of: forest, river, urban, farmland.", "ids": [1, 4134, 1598, 278, 1967, 964, 697, 310, 29901, 13569, 29892, 8580, 29892, 17164, 29892, 2215, 828, 392, 29889], "decoded": "Classify the image into one of: forest, river, urban, farmland."}
+{"text": "The quick brown fox jumps over the lazy dog.", "ids": [1, 450, 4996, 17354, 1701, 29916, 432, 17204, 975, 278, 17366, 11203, 29889], "decoded": "The quick brown fox jumps over the lazy dog."}
+{"text": "Une image satellite montrant un champ de blé près de Nantes.", "ids": [1, 10016, 1967, 28421, 1601, 509, 424, 443, 18480, 316, 1999, 29948, 16573, 316, 405, 3794, 29889], "decoded": "Une image satellite montrant un champ de blé près de Nantes."}
+{"text": "Ça déborde : élévation, forêt, rivière, côte d'Opale, œuvre.", "ids": [1, 29871, 30219, 29874, 1437, 4089, 311, 584, 7877, 5903, 362, 29892, 363, 11992, 29892, 28660, 29892, 14543, 371, 270, 29915, 11746, 744, 29892, 29871, 19898, 29889], "decoded": "Ça déborde : élévation, forêt, rivière, côte d'Opale, œuvre."}
+{"text": "Ünïcödé façade naïve café résumé", "ids": [1, 7189, 29876, 30085, 29883, 9289, 29948, 2258, 30019, 1943, 1055, 30085, 345, 274, 28059, 6896, 398, 29948], "decoded": "Ünïcödé façade naïve café résumé"}
+{"text": "数字 12345 和坐标 47.2184° N, 1.5536° W", "ids": [1, 29871, 30354, 30578, 29871, 29896, 29906, 29941, 29946, 29945, 29871, 30503, 232, 160, 147, 31062, 29871, 29946, 29955, 29889, 29906, 29896, 29947, 29946, 30073, 405, 29892, 29871, 29896, 29889, 29945, 29945, 29941, 29953, 30073, 399], "decoded": "数字 12345 和坐标 47.2184° N, 1.5536° W"}
+{"text": "日本語のテキスト", "ids": [1, 29871, 30325, 30346, 30968, 30199, 30572, 30454, 30255, 30279], "decoded": "日本語のテキスト"}
+{"text": "한국어 텍스트", "ids": [1, 29871, 30877, 31293, 31129, 29871, 240, 136, 144, 30784, 31177], "decoded": "한국어 텍스트"}
+{"text": "Русский текст", "ids": [1, 29006, 2542, 23567, 464], "decoded": "Русский текст"}
+{"text": "العربية", "ids": [1, 24508, 30218, 30156, 30177, 30163, 30242], "decoded": "العربية"}
+{"text": "emoji 😀🛰️🌍🔥", "ids": [1, 953, 29877, 2397, 29871, 243, 162, 155, 131, 243, 162, 158, 179, 30598, 31494, 243, 162, 151, 168], "decoded": "emoji 😀🛰️🌍🔥"}
+{"text": "🛰", "ids": [1, 29871, 243, 162, 158, 179], "decoded": "🛰"}
+{"text": "👨‍👩‍👧", "ids": [1, 29871, 243, 162, 148, 171, 30722, 243, 162, 148, 172, 30722, 243, 162, 148, 170], "decoded": "👨‍👩‍👧"}
+{"text": "a😀b", "ids": [1, 263, 243, 162, 155, 131, 29890], "decoded": "a😀b"}
+{"text": "0", "ids": [1, 29871, 29900], "decoded": "0"}
+{"text": "1", "ids": [1, 29871, 29896], "decoded": "1"}
+{"text": "12", "ids": [1, 29871, 29896, 29906], "decoded": "12"}
+{"text": "123", "ids": [1, 29871, 29896, 29906, 29941], "decoded": "123"}
+{"text": "1234567890", "ids": [1, 29871, 29896, 29906, 29941, 29946, 29945, 29953, 29955, 29947, 29929, 29900], "decoded": "1234567890"}
+{"text": "3.14159", "ids": [1, 29871, 29941, 29889, 29896, 29946, 29896, 29945, 29929], "decoded": "3.14159"}
+{"text": "-42", "ids": [1, 448, 29946, 29906], "decoded": "-42"}
+{"text": "1e-5", "ids": [1, 29871, 29896, 29872, 29899, 29945], "decoded": "1e-5"}
+{"text": "1,000,000", "ids": [1, 29871, 29896, 29892, 29900, 29900, 29900, 29892, 29900, 29900, 29900], "decoded": "1,000,000"}
+{"text": "47.2184, -1.5536", "ids": [1, 29871, 29946, 29955, 29889, 29906, 29896, 29947, 29946, 29892, 448, 29896, 29889, 29945, 29945, 29941, 29953], "decoded": "47.2184, -1.5536"}
+{"text": "[[10, 20, 30, 40]]", "ids": [1, 5519, 29896, 29900, 29892, 29871, 29906, 29900, 29892, 29871, 29941, 29900, 29892, 29871, 29946, 29900, 5262], "decoded": "[[10, 20, 30, 40]]"}
+{"text": "[[10, 20, 30, 40, 45]]", "ids": [1, 5519, 29896, 29900, 29892, 29871, 29906, 29900, 29892, 29871, 29941, 29900, 29892, 29871, 29946, 29900, 29892, 29871, 29946, 29945, 5262], "decoded": "[[10, 20, 30, 40, 45]]"}
+{"text": "{<10><20><30><40>|<45>}", "ids": [1, 426, 29966, 29896, 29900, 5299, 29906, 29900, 5299, 29941, 29900, 5299, 29946, 29900, 29958, 29989, 29966, 29946, 29945, 29958, 29913], "decoded": "{<10><20><30><40>|<45>}"}
+{"text": "x1=12 y1=34 x2=56 y2=78", "ids": [1, 921, 29896, 29922, 29896, 29906, 343, 29896, 29922, 29941, 29946, 921, 29906, 29922, 29945, 29953, 343, 29906, 29922, 29955, 29947], "decoded": "x1=12 y1=34 x2=56 y2=78"}
+{"text": "EPSG:32630", "ids": [1, 382, 7024, 29954, 29901, 29941, 29906, 29953, 29941, 29900], "decoded": "EPSG:32630"}
+{"text": "2026-12-18T09:24:00Z", "ids": [1, 29871, 29906, 29900, 29906, 29953, 29899, 29896, 29906, 29899, 29896, 29947, 29911, 29900, 29929, 29901, 29906, 29946, 29901, 29900, 29900, 29999], "decoded": "2026-12-18T09:24:00Z"}
+{"text": "path/to/file.tif", "ids": [1, 2224, 29914, 517, 29914, 1445, 29889, 29873, 361], "decoded": "path/to/file.tif"}
+{"text": "https://example.org/a?b=c&d=e", "ids": [1, 2045, 597, 4773, 29889, 990, 29914, 29874, 29973, 29890, 29922, 29883, 29987, 29881, 29922, 29872], "decoded": "https://example.org/a?b=c&d=e"}
+{"text": "C++ and C# and F#", "ids": [1, 315, 1817, 322, 315, 29937, 322, 383, 29937], "decoded": "C++ and C# and F#"}
+{"text": "snake_case CamelCase kebab-case", "ids": [1, 269, 21040, 29918, 4878, 5500, 295, 8259, 413, 774, 370, 29899, 4878], "decoded": "snake_case CamelCase kebab-case"}
+{"text": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx", "ids": [1, 921, 14633, 14633, 14633, 14633, 14633, 14633, 14633, 14633, 14633, 14633, 14633, 4419, 12353], "decoded": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"}
+{"text": "abababababababababababababababababababababababababababababababababababababababab", "ids": [1, 633, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370, 370], "decoded": "abababababababababababababababababababababababababababababababababababababababab"}
+{"text": " . . . . . . . . . . . . . . . . . . . .", "ids": [1, 29871, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869, 869], "decoded": " . . . . . . . . . . . . . . . . . . . ."}
+{"text": "....", "ids": [1, 13035], "decoded": "...."}
+{"text": "!!!", "ids": [1, 1738, 6824], "decoded": "!!!"}
+{"text": "???", "ids": [1, 1577, 8773], "decoded": "???"}
+{"text": "---", "ids": [1, 11474], "decoded": "---"}
+{"text": "▁", "ids": [1, 259], "decoded": " "}
+{"text": "▁hello", "ids": [1, 29871, 22172], "decoded": " hello"}
+{"text": "hello▁world", "ids": [1, 22172, 3186], "decoded": "hello world"}
+{"text": " ▁ ", "ids": [1, 268], "decoded": "   "}
+{"text": "▁▁", "ids": [1, 1678], "decoded": "  "}
+{"text": " nbsp", "ids": [1, 20246, 14239], "decoded": " nbsp"}
+{"text": "zero​width", "ids": [1, 5225, 30166, 2103], "decoded": "zero​width"}
+{"text": "　ideographic space", "ids": [1, 29871, 30358, 680, 12122, 2913], "decoded": "　ideographic space"}
+{"text": "tab\tseparated\tvalues", "ids": [1, 4434, 12, 25048, 630, 12, 5975], "decoded": "tab\tseparated\tvalues"}
+{"text": "multiple   spaces   here", "ids": [1, 2999, 259, 8162, 259, 1244], "decoded": "multiple   spaces   here"}
+{"text": "ends with newline\n", "ids": [1, 10614, 411, 25899, 13], "decoded": "ends with newline\n"}
+{"text": "  \n  mixed \t whitespace \n", "ids": [1, 1678, 13, 29871, 12849, 29871, 12, 24358, 29871, 13], "decoded": "  \n  mixed \t whitespace \n"}
+{"text": "你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。", "ids": [1, 29871, 30919, 30392, 31272, 30429, 30581, 30313, 31041, 31676, 30815, 31195, 236, 173, 143, 232, 177, 167, 31986, 30733, 31427, 233, 180, 167, 31030, 31615, 31026, 30910, 30210, 31900, 30486, 30923, 31382, 31613, 30257, 31382, 30883, 30214, 31144, 30333, 30548, 232, 146, 174, 17579, 29963, 29931, 29892, 29871, 30392, 30287, 30502, 30417, 30406, 31352, 232, 177, 182, 30210, 30313, 31041, 31676, 30815, 31931, 30880, 30267], "decoded": "你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。"}
+{"text": "<image>\nDescribe the image.", "ids": [1, 529, 3027, 29958, 13, 4002, 29581, 278, 1967, 29889], "decoded": "<image>\nDescribe the image."}
+{"text": "<s>", "ids": [1, 1], "decoded": ""}
+{"text": "</s>", "ids": [1, 2], "decoded": ""}
+{"text": "<unk>", "ids": [1, 0], "decoded": ""}
+{"text": "<s>hello", "ids": [1, 1, 12199], "decoded": "hello"}
+{"text": "hello</s>", "ids": [1, 22172, 2], "decoded": "hello"}
+{"text": "hello </s> world", "ids": [1, 22172, 29871, 2, 11526], "decoded": "hello world"}
+{"text": "hello</s>  world", "ids": [1, 22172, 2, 11526], "decoded": "helloworld"}
+{"text": "<|end|>", "ids": [1, 29871, 32007], "decoded": "<|end|>"}
+{"text": "<|end|>  x", "ids": [1, 29871, 32007, 29916], "decoded": "<|end|> x"}
+{"text": "<|user|>\n hi", "ids": [1, 29871, 32010, 2918], "decoded": "<|user|> hi"}
+{"text": "<|assistant|>\n\n answer", "ids": [1, 29871, 32001, 12011], "decoded": "<|assistant|> answer"}
+{"text": "a<|end|>b", "ids": [1, 263, 32007, 29890], "decoded": "a <|end|> b"}
+{"text": "a <|end|> b", "ids": [1, 263, 29871, 32007, 29890], "decoded": "a  <|end|> b"}
+{"text": "<img></img>", "ids": [1, 32011, 32012], "decoded": ""}
+{"text": "<img> </img>", "ids": [1, 32011, 29871, 32012], "decoded": ""}
+{"text": "<ref>car</ref><box>[[1, 2, 3, 4]]</box>", "ids": [1, 32016, 4287, 32017, 32018, 8999, 29896, 29892, 29871, 29906, 29892, 29871, 29941, 29892, 29871, 29946, 5262, 32019], "decoded": "car[[1, 2, 3, 4]]"}
+{"text": "<ref> the red car </ref>", "ids": [1, 32016, 278, 2654, 1559, 29871, 32017], "decoded": "the red car "}
+{"text": "<quad>(1,2),(3,4)</quad>", "ids": [1, 32014, 29898, 29896, 29892, 29906, 21336, 29941, 29892, 29946, 29897, 32015], "decoded": "(1,2),(3,4)"}
+{"text": "<|endoftext|>", "ids": [1, 29871, 32000], "decoded": "<|endoftext|>"}
+{"text": "<|placeholder1|>x", "ids": [1, 29871, 32002, 29916], "decoded": "<|placeholder1|> x"}
+{"text": "<IMG_CONTEXT><IMG_CONTEXT>", "ids": [1, 32013, 32013], "decoded": ""}
+{"text": "<<s>>", "ids": [1, 529, 1, 29958], "decoded": "<>"}
+{"text": "</s</s>>", "ids": [1, 1533, 29879, 2, 29958], "decoded": "</s>"}
+{"text": "<img", "ids": [1, 529, 2492], "decoded": "<img"}
+{"text": "img>", "ids": [1, 10153, 29958], "decoded": "img>"}
+{"text": "[caption", "ids": [1, 518, 6671], "decoded": "[caption"}
+{"text": "caption]", "ids": [1, 5777, 683, 29962], "decoded": "caption]"}
+{"text": "<s>", "ids": [1, 1], "decoded": ""}
+{"text": " <s>", "ids": [1, 259, 1], "decoded": " "}
+{"text": "<s> ", "ids": [1, 1, 29871], "decoded": ""}
+{"text": "x<s>y", "ids": [1, 921, 1, 29891], "decoded": "xy"}
+{"text": "x <s> y", "ids": [1, 921, 29871, 1, 343], "decoded": "x  y"}
+{"text": "<s>\ntext", "ids": [1, 1, 13, 726], "decoded": "\ntext"}
+{"text": "</s>", "ids": [1, 2], "decoded": ""}
+{"text": " </s>", "ids": [1, 259, 2], "decoded": " "}
+{"text": "</s> ", "ids": [1, 2], "decoded": ""}
+{"text": "x</s>y", "ids": [1, 921, 2, 29891], "decoded": "xy"}
+{"text": "x </s> y", "ids": [1, 921, 29871, 2, 29891], "decoded": "x y"}
+{"text": "</s>\ntext", "ids": [1, 2, 726], "decoded": "text"}
+{"text": "<unk>", "ids": [1, 0], "decoded": ""}
+{"text": " <unk>", "ids": [1, 259, 0], "decoded": " "}
+{"text": "<unk> ", "ids": [1, 0, 29871], "decoded": ""}
+{"text": "x<unk>y", "ids": [1, 921, 0, 29891], "decoded": "xy"}
+{"text": "x <unk> y", "ids": [1, 921, 29871, 0, 343], "decoded": "x  y"}
+{"text": "<unk>\ntext", "ids": [1, 0, 13, 726], "decoded": "\ntext"}
+{"text": "<|endoftext|>", "ids": [1, 29871, 32000], "decoded": "<|endoftext|>"}
+{"text": " <|endoftext|>", "ids": [1, 259, 32000], "decoded": "  <|endoftext|>"}
+{"text": "<|endoftext|> ", "ids": [1, 29871, 32000, 29871], "decoded": "<|endoftext|> "}
+{"text": "x<|endoftext|>y", "ids": [1, 921, 32000, 29891], "decoded": "x <|endoftext|> y"}
+{"text": "x <|endoftext|> y", "ids": [1, 921, 29871, 32000, 343], "decoded": "x  <|endoftext|> y"}
+{"text": "<|endoftext|>\ntext", "ids": [1, 29871, 32000, 13, 726], "decoded": "<|endoftext|> \ntext"}
+{"text": "<|assistant|>", "ids": [1, 29871, 32001], "decoded": "<|assistant|>"}
+{"text": " <|assistant|>", "ids": [1, 259, 32001], "decoded": "  <|assistant|>"}
+{"text": "<|assistant|> ", "ids": [1, 29871, 32001], "decoded": "<|assistant|>"}
+{"text": "x<|assistant|>y", "ids": [1, 921, 32001, 29891], "decoded": "x <|assistant|> y"}
+{"text": "x <|assistant|> y", "ids": [1, 921, 29871, 32001, 29891], "decoded": "x  <|assistant|> y"}
+{"text": "<|assistant|>\ntext", "ids": [1, 29871, 32001, 726], "decoded": "<|assistant|> text"}
+{"text": "<|system|>", "ids": [1, 29871, 32006], "decoded": "<|system|>"}
+{"text": " <|system|>", "ids": [1, 259, 32006], "decoded": "  <|system|>"}
+{"text": "<|system|> ", "ids": [1, 29871, 32006], "decoded": "<|system|>"}
+{"text": "x<|system|>y", "ids": [1, 921, 32006, 29891], "decoded": "x <|system|> y"}
+{"text": "x <|system|> y", "ids": [1, 921, 29871, 32006, 29891], "decoded": "x  <|system|> y"}
+{"text": "<|system|>\ntext", "ids": [1, 29871, 32006, 726], "decoded": "<|system|> text"}
+{"text": "<|end|>", "ids": [1, 29871, 32007], "decoded": "<|end|>"}
+{"text": " <|end|>", "ids": [1, 259, 32007], "decoded": "  <|end|>"}
+{"text": "<|end|> ", "ids": [1, 29871, 32007], "decoded": "<|end|>"}
+{"text": "x<|end|>y", "ids": [1, 921, 32007, 29891], "decoded": "x <|end|> y"}
+{"text": "x <|end|> y", "ids": [1, 921, 29871, 32007, 29891], "decoded": "x  <|end|> y"}
+{"text": "<|end|>\ntext", "ids": [1, 29871, 32007, 726], "decoded": "<|end|> text"}
+{"text": "<|user|>", "ids": [1, 29871, 32010], "decoded": "<|user|>"}
+{"text": " <|user|>", "ids": [1, 259, 32010], "decoded": "  <|user|>"}
+{"text": "<|user|> ", "ids": [1, 29871, 32010], "decoded": "<|user|>"}
+{"text": "x<|user|>y", "ids": [1, 921, 32010, 29891], "decoded": "x <|user|> y"}
+{"text": "x <|user|> y", "ids": [1, 921, 29871, 32010, 29891], "decoded": "x  <|user|> y"}
+{"text": "<|user|>\ntext", "ids": [1, 29871, 32010, 726], "decoded": "<|user|> text"}
+{"text": "<img>", "ids": [1, 32011], "decoded": ""}
+{"text": " <img>", "ids": [1, 259, 32011], "decoded": " "}
+{"text": "<img> ", "ids": [1, 32011, 29871], "decoded": ""}
+{"text": "x<img>y", "ids": [1, 921, 32011, 29891], "decoded": "xy"}
+{"text": "x <img> y", "ids": [1, 921, 29871, 32011, 343], "decoded": "x  y"}
+{"text": "<img>\ntext", "ids": [1, 32011, 13, 726], "decoded": "\ntext"}
+{"text": "</img>", "ids": [1, 32012], "decoded": ""}
+{"text": " </img>", "ids": [1, 259, 32012], "decoded": " "}
+{"text": "</img> ", "ids": [1, 32012, 29871], "decoded": ""}
+{"text": "x</img>y", "ids": [1, 921, 32012, 29891], "decoded": "xy"}
+{"text": "x </img> y", "ids": [1, 921, 29871, 32012, 343], "decoded": "x  y"}
+{"text": "</img>\ntext", "ids": [1, 32012, 13, 726], "decoded": "\ntext"}
+{"text": "<IMG_CONTEXT>", "ids": [1, 32013], "decoded": ""}
+{"text": " <IMG_CONTEXT>", "ids": [1, 259, 32013], "decoded": " "}
+{"text": "<IMG_CONTEXT> ", "ids": [1, 32013, 29871], "decoded": ""}
+{"text": "x<IMG_CONTEXT>y", "ids": [1, 921, 32013, 29891], "decoded": "xy"}
+{"text": "x <IMG_CONTEXT> y", "ids": [1, 921, 29871, 32013, 343], "decoded": "x  y"}
+{"text": "<IMG_CONTEXT>\ntext", "ids": [1, 32013, 13, 726], "decoded": "\ntext"}
+{"text": "<quad>", "ids": [1, 32014], "decoded": ""}
+{"text": " <quad>", "ids": [1, 259, 32014], "decoded": " "}
+{"text": "<quad> ", "ids": [1, 32014, 29871], "decoded": ""}
+{"text": "x<quad>y", "ids": [1, 921, 32014, 29891], "decoded": "xy"}
+{"text": "x <quad> y", "ids": [1, 921, 29871, 32014, 343], "decoded": "x  y"}
+{"text": "<quad>\ntext", "ids": [1, 32014, 13, 726], "decoded": "\ntext"}
+{"text": "</quad>", "ids": [1, 32015], "decoded": ""}
+{"text": " </quad>", "ids": [1, 259, 32015], "decoded": " "}
+{"text": "</quad> ", "ids": [1, 32015, 29871], "decoded": ""}
+{"text": "x</quad>y", "ids": [1, 921, 32015, 29891], "decoded": "xy"}
+{"text": "x </quad> y", "ids": [1, 921, 29871, 32015, 343], "decoded": "x  y"}
+{"text": "</quad>\ntext", "ids": [1, 32015, 13, 726], "decoded": "\ntext"}
+{"text": "<ref>", "ids": [1, 32016], "decoded": ""}
+{"text": " <ref>", "ids": [1, 259, 32016], "decoded": " "}
+{"text": "<ref> ", "ids": [1, 32016, 29871], "decoded": ""}
+{"text": "x<ref>y", "ids": [1, 921, 32016, 29891], "decoded": "xy"}
+{"text": "x <ref> y", "ids": [1, 921, 29871, 32016, 343], "decoded": "x  y"}
+{"text": "<ref>\ntext", "ids": [1, 32016, 13, 726], "decoded": "\ntext"}
+{"text": "</ref>", "ids": [1, 32017], "decoded": ""}
+{"text": " </ref>", "ids": [1, 259, 32017], "decoded": " "}
+{"text": "</ref> ", "ids": [1, 32017, 29871], "decoded": ""}
+{"text": "x</ref>y", "ids": [1, 921, 32017, 29891], "decoded": "xy"}
+{"text": "x </ref> y", "ids": [1, 921, 29871, 32017, 343], "decoded": "x  y"}
+{"text": "</ref>\ntext", "ids": [1, 32017, 13, 726], "decoded": "\ntext"}
+{"text": "<box>", "ids": [1, 32018], "decoded": ""}
+{"text": " <box>", "ids": [1, 259, 32018], "decoded": " "}
+{"text": "<box> ", "ids": [1, 32018, 29871], "decoded": ""}
+{"text": "x<box>y", "ids": [1, 921, 32018, 29891], "decoded": "xy"}
+{"text": "x <box> y", "ids": [1, 921, 29871, 32018, 343], "decoded": "x  y"}
+{"text": "<box>\ntext", "ids": [1, 32018, 13, 726], "decoded": "\ntext"}
+{"text": "</box>", "ids": [1, 32019], "decoded": ""}
+{"text": " </box>", "ids": [1, 259, 32019], "decoded": " "}
+{"text": "</box> ", "ids": [1, 32019, 29871], "decoded": ""}
+{"text": "x</box>y", "ids": [1, 921, 32019, 29891], "decoded": "xy"}
+{"text": "x </box> y", "ids": [1, 921, 29871, 32019, 343], "decoded": "x  y"}
+{"text": "</box>\ntext", "ids": [1, 32019, 13, 726], "decoded": "\ntext"}
+{"text": "<|placeholder1|>", "ids": [1, 29871, 32002], "decoded": "<|placeholder1|>"}
+{"text": " <|placeholder1|>", "ids": [1, 259, 32002], "decoded": "  <|placeholder1|>"}
+{"text": "<|placeholder1|> ", "ids": [1, 29871, 32002], "decoded": "<|placeholder1|>"}
+{"text": "x<|placeholder1|>y", "ids": [1, 921, 32002, 29891], "decoded": "x <|placeholder1|> y"}
+{"text": "x <|placeholder1|> y", "ids": [1, 921, 29871, 32002, 29891], "decoded": "x  <|placeholder1|> y"}
+{"text": "<|placeholder1|>\ntext", "ids": [1, 29871, 32002, 726], "decoded": "<|placeholder1|> text"}
+{"text": "<|placeholder6|>", "ids": [1, 29871, 32009], "decoded": "<|placeholder6|>"}
+{"text": " <|placeholder6|>", "ids": [1, 259, 32009], "decoded": "  <|placeholder6|>"}
+{"text": "<|placeholder6|> ", "ids": [1, 29871, 32009], "decoded": "<|placeholder6|>"}
+{"text": "x<|placeholder6|>y", "ids": [1, 921, 32009, 29891], "decoded": "x <|placeholder6|> y"}
+{"text": "x <|placeholder6|> y", "ids": [1, 921, 29871, 32009, 29891], "decoded": "x  <|placeholder6|> y"}
+{"text": "<|placeholder6|>\ntext", "ids": [1, 29871, 32009, 726], "decoded": "<|placeholder6|> text"}
+{"text": "[caption] [s2_rgb_10] <image>\n Describe.", "ids": [1, 32033, 29871, 32020, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption] [l8_rgb_30] <image>\n Describe.", "ids": [1, 32033, 29871, 32021, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption] [s2_ms_10] <image>\n Describe.", "ids": [1, 32033, 29871, 32022, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption] [hr_rgb_0.5] <image>\n Describe.", "ids": [1, 32033, 29871, 32023, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption] [hr_rgb_temp_0.5] <image>\n Describe.", "ids": [1, 32033, 29871, 32024, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption] [hr_rgbi_0.5] <image>\n Describe.", "ids": [1, 32033, 29871, 32025, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption] [s1_vh_10] <image>\n Describe.", "ids": [1, 32033, 29871, 32026, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption] [s1_vh_1] <image>\n Describe.", "ids": [1, 32033, 29871, 32027, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[caption]What?", "ids": [1, 32033, 5618, 29973], "decoded": "What?"}
+{"text": " [caption] q", "ids": [1, 259, 32033, 3855], "decoded": "  q"}
+{"text": "[classify] [s2_rgb_10] <image>\n Describe.", "ids": [1, 32031, 29871, 32020, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify] [l8_rgb_30] <image>\n Describe.", "ids": [1, 32031, 29871, 32021, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify] [s2_ms_10] <image>\n Describe.", "ids": [1, 32031, 29871, 32022, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify] [hr_rgb_0.5] <image>\n Describe.", "ids": [1, 32031, 29871, 32023, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify] [hr_rgb_temp_0.5] <image>\n Describe.", "ids": [1, 32031, 29871, 32024, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify] [hr_rgbi_0.5] <image>\n Describe.", "ids": [1, 32031, 29871, 32025, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify] [s1_vh_10] <image>\n Describe.", "ids": [1, 32031, 29871, 32026, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify] [s1_vh_1] <image>\n Describe.", "ids": [1, 32031, 29871, 32027, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[classify]What?", "ids": [1, 32031, 5618, 29973], "decoded": "What?"}
+{"text": " [classify] q", "ids": [1, 259, 32031, 3855], "decoded": "  q"}
+{"text": "[identify] [s2_rgb_10] <image>\n Describe.", "ids": [1, 32032, 29871, 32020, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify] [l8_rgb_30] <image>\n Describe.", "ids": [1, 32032, 29871, 32021, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify] [s2_ms_10] <image>\n Describe.", "ids": [1, 32032, 29871, 32022, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify] [hr_rgb_0.5] <image>\n Describe.", "ids": [1, 32032, 29871, 32023, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify] [hr_rgb_temp_0.5] <image>\n Describe.", "ids": [1, 32032, 29871, 32024, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify] [hr_rgbi_0.5] <image>\n Describe.", "ids": [1, 32032, 29871, 32025, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify] [s1_vh_10] <image>\n Describe.", "ids": [1, 32032, 29871, 32026, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify] [s1_vh_1] <image>\n Describe.", "ids": [1, 32032, 29871, 32027, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[identify]What?", "ids": [1, 32032, 5618, 29973], "decoded": "What?"}
+{"text": " [identify] q", "ids": [1, 259, 32032, 3855], "decoded": "  q"}
+{"text": "[grounding] [s2_rgb_10] <image>\n Describe.", "ids": [1, 32029, 29871, 32020, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding] [l8_rgb_30] <image>\n Describe.", "ids": [1, 32029, 29871, 32021, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding] [s2_ms_10] <image>\n Describe.", "ids": [1, 32029, 29871, 32022, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding] [hr_rgb_0.5] <image>\n Describe.", "ids": [1, 32029, 29871, 32023, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding] [hr_rgb_temp_0.5] <image>\n Describe.", "ids": [1, 32029, 29871, 32024, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding] [hr_rgbi_0.5] <image>\n Describe.", "ids": [1, 32029, 29871, 32025, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding] [s1_vh_10] <image>\n Describe.", "ids": [1, 32029, 29871, 32026, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding] [s1_vh_1] <image>\n Describe.", "ids": [1, 32029, 29871, 32027, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[grounding]What?", "ids": [1, 32029, 5618, 29973], "decoded": "What?"}
+{"text": " [grounding] q", "ids": [1, 259, 32029, 3855], "decoded": "  q"}
+{"text": "[refer] [s2_rgb_10] <image>\n Describe.", "ids": [1, 32030, 29871, 32020, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer] [l8_rgb_30] <image>\n Describe.", "ids": [1, 32030, 29871, 32021, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer] [s2_ms_10] <image>\n Describe.", "ids": [1, 32030, 29871, 32022, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer] [hr_rgb_0.5] <image>\n Describe.", "ids": [1, 32030, 29871, 32023, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer] [hr_rgb_temp_0.5] <image>\n Describe.", "ids": [1, 32030, 29871, 32024, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer] [hr_rgbi_0.5] <image>\n Describe.", "ids": [1, 32030, 29871, 32025, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer] [s1_vh_10] <image>\n Describe.", "ids": [1, 32030, 29871, 32026, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer] [s1_vh_1] <image>\n Describe.", "ids": [1, 32030, 29871, 32027, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[refer]What?", "ids": [1, 32030, 5618, 29973], "decoded": "What?"}
+{"text": " [refer] q", "ids": [1, 259, 32030, 3855], "decoded": "  q"}
+{"text": "[changedet] [s2_rgb_10] <image>\n Describe.", "ids": [1, 32034, 29871, 32020, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet] [l8_rgb_30] <image>\n Describe.", "ids": [1, 32034, 29871, 32021, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet] [s2_ms_10] <image>\n Describe.", "ids": [1, 32034, 29871, 32022, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet] [hr_rgb_0.5] <image>\n Describe.", "ids": [1, 32034, 29871, 32023, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet] [hr_rgb_temp_0.5] <image>\n Describe.", "ids": [1, 32034, 29871, 32024, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet] [hr_rgbi_0.5] <image>\n Describe.", "ids": [1, 32034, 29871, 32025, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet] [s1_vh_10] <image>\n Describe.", "ids": [1, 32034, 29871, 32026, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet] [s1_vh_1] <image>\n Describe.", "ids": [1, 32034, 29871, 32027, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[changedet]What?", "ids": [1, 32034, 5618, 29973], "decoded": "What?"}
+{"text": " [changedet] q", "ids": [1, 259, 32034, 3855], "decoded": "  q"}
+{"text": "[treeclassify] [s2_rgb_10] <image>\n Describe.", "ids": [1, 32028, 29871, 32020, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify] [l8_rgb_30] <image>\n Describe.", "ids": [1, 32028, 29871, 32021, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify] [s2_ms_10] <image>\n Describe.", "ids": [1, 32028, 29871, 32022, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify] [hr_rgb_0.5] <image>\n Describe.", "ids": [1, 32028, 29871, 32023, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify] [hr_rgb_temp_0.5] <image>\n Describe.", "ids": [1, 32028, 29871, 32024, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify] [hr_rgbi_0.5] <image>\n Describe.", "ids": [1, 32028, 29871, 32025, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify] [s1_vh_10] <image>\n Describe.", "ids": [1, 32028, 29871, 32026, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify] [s1_vh_1] <image>\n Describe.", "ids": [1, 32028, 29871, 32027, 529, 3027, 29958, 13, 20355, 915, 29889], "decoded": " <image>\n Describe."}
+{"text": "[treeclassify]What?", "ids": [1, 32028, 5618, 29973], "decoded": "What?"}
+{"text": " [treeclassify] q", "ids": [1, 259, 32028, 3855], "decoded": "  q"}
+{"text": "[s2_rgb_10]\nquestion?", "ids": [1, 32020, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "[l8_rgb_30]\nquestion?", "ids": [1, 32021, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "[s2_ms_10]\nquestion?", "ids": [1, 32022, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "[hr_rgb_0.5]\nquestion?", "ids": [1, 32023, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "[hr_rgb_temp_0.5]\nquestion?", "ids": [1, 32024, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "[hr_rgbi_0.5]\nquestion?", "ids": [1, 32025, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "[s1_vh_10]\nquestion?", "ids": [1, 32026, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "[s1_vh_1]\nquestion?", "ids": [1, 32027, 13, 12470, 29973], "decoded": "\nquestion?"}
+{"text": "<|system|>\n你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。<|end|><|user|>\n<img><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT></img>\n[caption] [hr_rgb_0.5] Describe the image.<|end|><|assistant|>\n", "ids": [1, 29871, 32006, 30919, 30392, 31272, 30429, 30581, 30313, 31041, 31676, 30815, 31195, 236, 173, 143, 232, 177, 167, 31986, 30733, 31427, 233, 180, 167, 31030, 31615, 31026, 30910, 30210, 31900, 30486, 30923, 31382, 31613, 30257, 31382, 30883, 30214, 31144, 30333, 30548, 232, 146, 174, 17579, 29963, 29931, 29892, 29871, 30392, 30287, 30502, 30417, 30406, 31352, 232, 177, 182, 30210, 30313, 31041, 31676, 30815, 31931, 30880, 30267, 32007, 32010, 32011, 32013, 32013, 32013, 32012, 13, 32033, 29871, 32023, 20355, 915, 278, 1967, 29889, 32007, 32001], "decoded": "<|system|> 你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。 <|end|> <|user|> \n  Describe the image. <|end|> <|assistant|>"}
+{"text": "<|system|>\n你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。<|end|><|user|>\n[refer] [hr_rgb_0.5] <img><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT></img> \n Give me the location of the plane<|end|><|assistant|>\n", "ids": [1, 29871, 32006, 30919, 30392, 31272, 30429, 30581, 30313, 31041, 31676, 30815, 31195, 236, 173, 143, 232, 177, 167, 31986, 30733, 31427, 233, 180, 167, 31030, 31615, 31026, 30910, 30210, 31900, 30486, 30923, 31382, 31613, 30257, 31382, 30883, 30214, 31144, 30333, 30548, 232, 146, 174, 17579, 29963, 29931, 29892, 29871, 30392, 30287, 30502, 30417, 30406, 31352, 232, 177, 182, 30210, 30313, 31041, 31676, 30815, 31931, 30880, 30267, 32007, 32010, 32030, 29871, 32023, 29871, 32011, 32013, 32013, 32013, 32012, 29871, 13, 25538, 592, 278, 4423, 310, 278, 10694, 32007, 32001], "decoded": "<|system|> 你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。 <|end|> <|user|>   \n Give me the location of the plane <|end|> <|assistant|>"}
+{"text": "<|system|>\n你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。<|end|><|user|>\n[changedet] [hr_rgb_temp_0.5] <img><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT></img> <img><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT></img> \n What changed?<|end|><|assistant|>\n", "ids": [1, 29871, 32006, 30919, 30392, 31272, 30429, 30581, 30313, 31041, 31676, 30815, 31195, 236, 173, 143, 232, 177, 167, 31986, 30733, 31427, 233, 180, 167, 31030, 31615, 31026, 30910, 30210, 31900, 30486, 30923, 31382, 31613, 30257, 31382, 30883, 30214, 31144, 30333, 30548, 232, 146, 174, 17579, 29963, 29931, 29892, 29871, 30392, 30287, 30502, 30417, 30406, 31352, 232, 177, 182, 30210, 30313, 31041, 31676, 30815, 31931, 30880, 30267, 32007, 32010, 32034, 29871, 32024, 29871, 32011, 32013, 32013, 32013, 32012, 29871, 32011, 32013, 32013, 32013, 32012, 29871, 13, 1724, 3939, 29973, 32007, 32001], "decoded": "<|system|> 你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。 <|end|> <|user|>    \n What changed? <|end|> <|assistant|>"}
+{"text": "<|system|>\n你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。<|end|><|user|>\n<img><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT></img>\nHi<|end|><|assistant|>\nHello! A field.<|end|><|user|>\nMore?<|end|><|assistant|>\n  It has a road.  <|end|><|user|>\n<img><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT></img>\nWhat is this?<|end|><|assistant|>\n", "ids": [1, 29871, 32006, 30919, 30392, 31272, 30429, 30581, 30313, 31041, 31676, 30815, 31195, 236, 173, 143, 232, 177, 167, 31986, 30733, 31427, 233, 180, 167, 31030, 31615, 31026, 30910, 30210, 31900, 30486, 30923, 31382, 31613, 30257, 31382, 30883, 30214, 31144, 30333, 30548, 232, 146, 174, 17579, 29963, 29931, 29892, 29871, 30392, 30287, 30502, 30417, 30406, 31352, 232, 177, 182, 30210, 30313, 31041, 31676, 30815, 31931, 30880, 30267, 32007, 32010, 32011, 32013, 32013, 32013, 32013, 32013, 32012, 13, 18567, 32007, 32001, 10994, 29991, 319, 1746, 29889, 32007, 32010, 20761, 29973, 32007, 32001, 3112, 756, 263, 6520, 29889, 259, 32007, 32010, 32011, 32013, 32013, 32013, 32013, 32013, 32012, 13, 5618, 338, 445, 29973, 32007, 32001], "decoded": "<|system|> 你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。 <|end|> <|user|> \nHi <|end|> <|assistant|> Hello! A field. <|end|> <|user|> More? <|end|> <|assistant|> It has a road.   <|end|> <|user|> \nWhat is this? <|end|> <|assistant|>"}
+{"text": "<|system|>\n你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。<|end|><|user|>\n[classify] [s2_ms_10] <img><IMG_CONTEXT><IMG_CONTEXT><IMG_CONTEXT></img>\nClassify. Answer in one word.<|end|><|assistant|>\n", "ids": [1, 29871, 32006, 30919, 30392, 31272, 30429, 30581, 30313, 31041, 31676, 30815, 31195, 236, 173, 143, 232, 177, 167, 31986, 30733, 31427, 233, 180, 167, 31030, 31615, 31026, 30910, 30210, 31900, 30486, 30923, 31382, 31613, 30257, 31382, 30883, 30214, 31144, 30333, 30548, 232, 146, 174, 17579, 29963, 29931, 29892, 29871, 30392, 30287, 30502, 30417, 30406, 31352, 232, 177, 182, 30210, 30313, 31041, 31676, 30815, 31931, 30880, 30267, 32007, 32010, 32031, 29871, 32022, 29871, 32011, 32013, 32013, 32013, 32012, 13, 2385, 1598, 29889, 673, 297, 697, 1734, 29889, 32007, 32001], "decoded": "<|system|> 你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。 <|end|> <|user|>  \nClassify. Answer in one word. <|end|> <|assistant|>"}
+{"text": "<|system|>\n你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。<|end|><|user|>\nText only question?<|end|><|assistant|>\n", "ids": [1, 29871, 32006, 30919, 30392, 31272, 30429, 30581, 30313, 31041, 31676, 30815, 31195, 236, 173, 143, 232, 177, 167, 31986, 30733, 31427, 233, 180, 167, 31030, 31615, 31026, 30910, 30210, 31900, 30486, 30923, 31382, 31613, 30257, 31382, 30883, 30214, 31144, 30333, 30548, 232, 146, 174, 17579, 29963, 29931, 29892, 29871, 30392, 30287, 30502, 30417, 30406, 31352, 232, 177, 182, 30210, 30313, 31041, 31676, 30815, 31931, 30880, 30267, 32007, 32010, 1626, 871, 1139, 29973, 32007, 32001], "decoded": "<|system|> 你是由上海人工智能实验室联合商汤科技开发的书生多模态大模型，英文名叫InternVL, 是一个有用无害的人工智能助手。 <|end|> <|user|> Text only question? <|end|> <|assistant|>"}
+{"text": "Region 0: object at [[0, 0, 20, 15]] angle 0", "ids": [1, 11069, 29871, 29900, 29901, 1203, 472, 5519, 29900, 29892, 29871, 29900, 29892, 29871, 29906, 29900, 29892, 29871, 29896, 29945, 5262, 10696, 29871, 29900], "decoded": "Region 0: object at [[0, 0, 20, 15]] angle 0"}
+{"text": "Region 1: object at [[7, 13, 27, 28]] angle 3", "ids": [1, 11069, 29871, 29896, 29901, 1203, 472, 5519, 29955, 29892, 29871, 29896, 29941, 29892, 29871, 29906, 29955, 29892, 29871, 29906, 29947, 5262, 10696, 29871, 29941], "decoded": "Region 1: object at [[7, 13, 27, 28]] angle 3"}
+{"text": "Region 2: object at [[14, 26, 34, 41]] angle 6", "ids": [1, 11069, 29871, 29906, 29901, 1203, 472, 5519, 29896, 29946, 29892, 29871, 29906, 29953, 29892, 29871, 29941, 29946, 29892, 29871, 29946, 29896, 5262, 10696, 29871, 29953], "decoded": "Region 2: object at [[14, 26, 34, 41]] angle 6"}
+{"text": "Region 3: object at [[21, 39, 41, 54]] angle 9", "ids": [1, 11069, 29871, 29941, 29901, 1203, 472, 5519, 29906, 29896, 29892, 29871, 29941, 29929, 29892, 29871, 29946, 29896, 29892, 29871, 29945, 29946, 5262, 10696, 29871, 29929], "decoded": "Region 3: object at [[21, 39, 41, 54]] angle 9"}
+{"text": "Region 4: object at [[28, 52, 48, 67]] angle 12", "ids": [1, 11069, 29871, 29946, 29901, 1203, 472, 5519, 29906, 29947, 29892, 29871, 29945, 29906, 29892, 29871, 29946, 29947, 29892, 29871, 29953, 29955, 5262, 10696, 29871, 29896, 29906], "decoded": "Region 4: object at [[28, 52, 48, 67]] angle 12"}
+{"text": "Region 5: object at [[35, 65, 55, 80]] angle 15", "ids": [1, 11069, 29871, 29945, 29901, 1203, 472, 5519, 29941, 29945, 29892, 29871, 29953, 29945, 29892, 29871, 29945, 29945, 29892, 29871, 29947, 29900, 5262, 10696, 29871, 29896, 29945], "decoded": "Region 5: object at [[35, 65, 55, 80]] angle 15"}
+{"text": "Region 6: object at [[42, 78, 62, 93]] angle 18", "ids": [1, 11069, 29871, 29953, 29901, 1203, 472, 5519, 29946, 29906, 29892, 29871, 29955, 29947, 29892, 29871, 29953, 29906, 29892, 29871, 29929, 29941, 5262, 10696, 29871, 29896, 29947], "decoded": "Region 6: object at [[42, 78, 62, 93]] angle 18"}
+{"text": "Region 7: object at [[49, 91, 69, 6]] angle 21", "ids": [1, 11069, 29871, 29955, 29901, 1203, 472, 5519, 29946, 29929, 29892, 29871, 29929, 29896, 29892, 29871, 29953, 29929, 29892, 29871, 29953, 5262, 10696, 29871, 29906, 29896], "decoded": "Region 7: object at [[49, 91, 69, 6]] angle 21"}
+{"text": "Region 8: object at [[56, 4, 76, 19]] angle 24", "ids": [1, 11069, 29871, 29947, 29901, 1203, 472, 5519, 29945, 29953, 29892, 29871, 29946, 29892, 29871, 29955, 29953, 29892, 29871, 29896, 29929, 5262, 10696, 29871, 29906, 29946], "decoded": "Region 8: object at [[56, 4, 76, 19]] angle 24"}
+{"text": "Region 9: object at [[63, 17, 83, 32]] angle 27", "ids": [1, 11069, 29871, 29929, 29901, 1203, 472, 5519, 29953, 29941, 29892, 29871, 29896, 29955, 29892, 29871, 29947, 29941, 29892, 29871, 29941, 29906, 5262, 10696, 29871, 29906, 29955], "decoded": "Region 9: object at [[63, 17, 83, 32]] angle 27"}
+{"text": "Region 10: object at [[70, 30, 90, 45]] angle 30", "ids": [1, 11069, 29871, 29896, 29900, 29901, 1203, 472, 5519, 29955, 29900, 29892, 29871, 29941, 29900, 29892, 29871, 29929, 29900, 29892, 29871, 29946, 29945, 5262, 10696, 29871, 29941, 29900], "decoded": "Region 10: object at [[70, 30, 90, 45]] angle 30"}
+{"text": "Region 11: object at [[77, 43, 97, 58]] angle 33", "ids": [1, 11069, 29871, 29896, 29896, 29901, 1203, 472, 5519, 29955, 29955, 29892, 29871, 29946, 29941, 29892, 29871, 29929, 29955, 29892, 29871, 29945, 29947, 5262, 10696, 29871, 29941, 29941], "decoded": "Region 11: object at [[77, 43, 97, 58]] angle 33"}
+{"text": "Region 12: object at [[84, 56, 4, 71]] angle 36", "ids": [1, 11069, 29871, 29896, 29906, 29901, 1203, 472, 5519, 29947, 29946, 29892, 29871, 29945, 29953, 29892, 29871, 29946, 29892, 29871, 29955, 29896, 5262, 10696, 29871, 29941, 29953], "decoded": "Region 12: object at [[84, 56, 4, 71]] angle 36"}
+{"text": "Region 13: object at [[91, 69, 11, 84]] angle 39", "ids": [1, 11069, 29871, 29896, 29941, 29901, 1203, 472, 5519, 29929, 29896, 29892, 29871, 29953, 29929, 29892, 29871, 29896, 29896, 29892, 29871, 29947, 29946, 5262, 10696, 29871, 29941, 29929], "decoded": "Region 13: object at [[91, 69, 11, 84]] angle 39"}
+{"text": "Region 14: object at [[98, 82, 18, 97]] angle 42", "ids": [1, 11069, 29871, 29896, 29946, 29901, 1203, 472, 5519, 29929, 29947, 29892, 29871, 29947, 29906, 29892, 29871, 29896, 29947, 29892, 29871, 29929, 29955, 5262, 10696, 29871, 29946, 29906], "decoded": "Region 14: object at [[98, 82, 18, 97]] angle 42"}
+{"text": "Region 15: object at [[5, 95, 25, 10]] angle 45", "ids": [1, 11069, 29871, 29896, 29945, 29901, 1203, 472, 5519, 29945, 29892, 29871, 29929, 29945, 29892, 29871, 29906, 29945, 29892, 29871, 29896, 29900, 5262, 10696, 29871, 29946, 29945], "decoded": "Region 15: object at [[5, 95, 25, 10]] angle 45"}
+{"text": "Region 16: object at [[12, 8, 32, 23]] angle 48", "ids": [1, 11069, 29871, 29896, 29953, 29901, 1203, 472, 5519, 29896, 29906, 29892, 29871, 29947, 29892, 29871, 29941, 29906, 29892, 29871, 29906, 29941, 5262, 10696, 29871, 29946, 29947], "decoded": "Region 16: object at [[12, 8, 32, 23]] angle 48"}
+{"text": "Region 17: object at [[19, 21, 39, 36]] angle 51", "ids": [1, 11069, 29871, 29896, 29955, 29901, 1203, 472, 5519, 29896, 29929, 29892, 29871, 29906, 29896, 29892, 29871, 29941, 29929, 29892, 29871, 29941, 29953, 5262, 10696, 29871, 29945, 29896], "decoded": "Region 17: object at [[19, 21, 39, 36]] angle 51"}
+{"text": "Region 18: object at [[26, 34, 46, 49]] angle 54", "ids": [1, 11069, 29871, 29896, 29947, 29901, 1203, 472, 5519, 29906, 29953, 29892, 29871, 29941, 29946, 29892, 29871, 29946, 29953, 29892, 29871, 29946, 29929, 5262, 10696, 29871, 29945, 29946], "decoded": "Region 18: object at [[26, 34, 46, 49]] angle 54"}
+{"text": "Region 19: object at [[33, 47, 53, 62]] angle 57", "ids": [1, 11069, 29871, 29896, 29929, 29901, 1203, 472, 5519, 29941, 29941, 29892, 29871, 29946, 29955, 29892, 29871, 29945, 29941, 29892, 29871, 29953, 29906, 5262, 10696, 29871, 29945, 29955], "decoded": "Region 19: object at [[33, 47, 53, 62]] angle 57"}
+{"text": "Region 20: object at [[40, 60, 60, 75]] angle 60", "ids": [1, 11069, 29871, 29906, 29900, 29901, 1203, 472, 5519, 29946, 29900, 29892, 29871, 29953, 29900, 29892, 29871, 29953, 29900, 29892, 29871, 29955, 29945, 5262, 10696, 29871, 29953, 29900], "decoded": "Region 20: object at [[40, 60, 60, 75]] angle 60"}
+{"text": "Region 21: object at [[47, 73, 67, 88]] angle 63", "ids": [1, 11069, 29871, 29906, 29896, 29901, 1203, 472, 5519, 29946, 29955, 29892, 29871, 29955, 29941, 29892, 29871, 29953, 29955, 29892, 29871, 29947, 29947, 5262, 10696, 29871, 29953, 29941], "decoded": "Region 21: object at [[47, 73, 67, 88]] angle 63"}
+{"text": "Region 22: object at [[54, 86, 74, 1]] angle 66", "ids": [1, 11069, 29871, 29906, 29906, 29901, 1203, 472, 5519, 29945, 29946, 29892, 29871, 29947, 29953, 29892, 29871, 29955, 29946, 29892, 29871, 29896, 5262, 10696, 29871, 29953, 29953], "decoded": "Region 22: object at [[54, 86, 74, 1]] angle 66"}
+{"text": "Region 23: object at [[61, 99, 81, 14]] angle 69", "ids": [1, 11069, 29871, 29906, 29941, 29901, 1203, 472, 5519, 29953, 29896, 29892, 29871, 29929, 29929, 29892, 29871, 29947, 29896, 29892, 29871, 29896, 29946, 5262, 10696, 29871, 29953, 29929], "decoded": "Region 23: object at [[61, 99, 81, 14]] angle 69"}
+{"text": "Region 24: object at [[68, 12, 88, 27]] angle 72", "ids": [1, 11069, 29871, 29906, 29946, 29901, 1203, 472, 5519, 29953, 29947, 29892, 29871, 29896, 29906, 29892, 29871, 29947, 29947, 29892, 29871, 29906, 29955, 5262, 10696, 29871, 29955, 29906], "decoded": "Region 24: object at [[68, 12, 88, 27]] angle 72"}
+{"text": "Region 25: object at [[75, 25, 95, 40]] angle 75", "ids": [1, 11069, 29871, 29906, 29945, 29901, 1203, 472, 5519, 29955, 29945, 29892, 29871, 29906, 29945, 29892, 29871, 29929, 29945, 29892, 29871, 29946, 29900, 5262, 10696, 29871, 29955, 29945], "decoded": "Region 25: object at [[75, 25, 95, 40]] angle 75"}
+{"text": "Region 26: object at [[82, 38, 2, 53]] angle 78", "ids": [1, 11069, 29871, 29906, 29953, 29901, 1203, 472, 5519, 29947, 29906, 29892, 29871, 29941, 29947, 29892, 29871, 29906, 29892, 29871, 29945, 29941, 5262, 10696, 29871, 29955, 29947], "decoded": "Region 26: object at [[82, 38, 2, 53]] angle 78"}
+{"text": "Region 27: object at [[89, 51, 9, 66]] angle 81", "ids": [1, 11069, 29871, 29906, 29955, 29901, 1203, 472, 5519, 29947, 29929, 29892, 29871, 29945, 29896, 29892, 29871, 29929, 29892, 29871, 29953, 29953, 5262, 10696, 29871, 29947, 29896], "decoded": "Region 27: object at [[89, 51, 9, 66]] angle 81"}
+{"text": "Region 28: object at [[96, 64, 16, 79]] angle 84", "ids": [1, 11069, 29871, 29906, 29947, 29901, 1203, 472, 5519, 29929, 29953, 29892, 29871, 29953, 29946, 29892, 29871, 29896, 29953, 29892, 29871, 29955, 29929, 5262, 10696, 29871, 29947, 29946], "decoded": "Region 28: object at [[96, 64, 16, 79]] angle 84"}
+{"text": "Region 29: object at [[3, 77, 23, 92]] angle 87", "ids": [1, 11069, 29871, 29906, 29929, 29901, 1203, 472, 5519, 29941, 29892, 29871, 29955, 29955, 29892, 29871, 29906, 29941, 29892, 29871, 29929, 29906, 5262, 10696, 29871, 29947, 29955], "decoded": "Region 29: object at [[3, 77, 23, 92]] angle 87"}

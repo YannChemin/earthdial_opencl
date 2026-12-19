@@ -1,0 +1,9 @@
+prefix=@CMAKE_INSTALL_PREFIX@
+libdir=${prefix}/@CMAKE_INSTALL_LIBDIR@
+includedir=${prefix}/@CMAKE_INSTALL_INCLUDEDIR@
+
+Name: edcl
+Description: EarthDial vision-language inference on OpenCL devices
+Version: @PROJECT_VERSION@
+Libs: -L${libdir} -ledcl
+Cflags: -I${includedir}

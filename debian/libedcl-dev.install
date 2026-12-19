@@ -1,0 +1,5 @@
+usr/include/edcl.h
+usr/lib/*/libedcl.so
+usr/lib/*/pkgconfig/edcl.pc
+usr/lib/*/cmake/edcl/
+usr/share/man/man3/libedcl.3

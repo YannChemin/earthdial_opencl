@@ -1,0 +1,24 @@
+# SPDX-License-Identifier: Unlicense
+# OpenCL runs on the CPU through PoCL, so the tests need no GPU. The weights
+# are not packaged: the model tests run only when the RGB q8 .edcl is
+# already present under $EDCL_MODELS, and are skipped otherwise.
+
+Test-Command: edcl --version && edcl info --json && edcl selftest
+Depends: edcl, pocl-opencl-icd
+Restrictions: allow-stderr, superficial
+
+Tests: python-module
+Depends: python3-edcl, pocl-opencl-icd, python3-pytest, python3-numpy
+Restrictions: allow-stderr
+
+Tests: c-program
+Depends: libedcl-dev, build-essential, pkgconf
+Restrictions: allow-stderr
+
+Tests: cmake-program
+Depends: libedcl-dev, build-essential, cmake
+Restrictions: allow-stderr
+
+Tests: convert
+Depends: edcl-convert, libedcl0, python3-pytest, python3-numpy
+Restrictions: allow-stderr

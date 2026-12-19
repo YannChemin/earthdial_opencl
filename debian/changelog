@@ -1,0 +1,10 @@
+edcl (0.1.0) unstable; urgency=medium
+
+  * Initial release: EarthDial (InternViT-300M and Phi-3-mini) on OpenCL
+    devices, with RGB, multispectral and SAR input through GDAL; greedy,
+    beam and sampled generation; boxes as GeoJSON; first-run download and
+    conversion of the weights; device profiles for CPU, integrated,
+    discrete and external GPUs; library, command, Python module and
+    reference converter.
+
+ -- Yann Chemin <dr.yann.chemin@gmail.com>  Fri, 18 Dec 2026 12:00:00 +0100

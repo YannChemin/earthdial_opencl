@@ -1,0 +1,8 @@
+#!/bin/sh
+# The installed reference converter against the library's C converter.
+# SPDX-License-Identifier: Unlicense
+set -e
+export EDCL_CONVERT=/usr/bin/edcl-convert
+export EDCL_LIBRARY="$(ldconfig -p | awk '/libedcl\.so\.0 /{print $NF; exit}')"
+cd "$AUTOPKGTEST_TMP"
+python3 -B -m pytest -q -p no:cacheprovider "$OLDPWD/tests/convert_test.py"

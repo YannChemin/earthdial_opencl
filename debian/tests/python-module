@@ -1,0 +1,7 @@
+#!/bin/sh
+# Test the installed Python module (python3-edcl).
+# SPDX-License-Identifier: Unlicense
+set -e
+export EDCL_DEVICE="${EDCL_DEVICE:-pocl}" EDCL_OFFLINE=1
+cd "$AUTOPKGTEST_TMP"
+python3 -B -m pytest -q -p no:cacheprovider "$OLDPWD/python/tests"

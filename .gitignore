@@ -1,0 +1,27 @@
+# Build trees and Python caches.
+/build/
+/build*/
+/obj-*/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# Debian build output.
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.substvars
+/debian/*.debhelper.log
+/debian/libedcl0/
+/debian/libedcl-dev/
+/debian/edcl/
+/debian/python3-edcl/
+/debian/edcl-convert/
+/debian/tmp/
+
+# Converted weights.
+*.edcl
+*.edcl.part
+
+# Working notes, kept local.
+/TODO.md

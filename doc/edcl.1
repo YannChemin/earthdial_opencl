@@ -1,0 +1,220 @@
+.\" SPDX-License-Identifier: Unlicense
+.TH EDCL 1 "December 2026" "edcl 0.1.0" "User Commands"
+.SH NAME
+edcl \- ask EarthDial questions about remote sensing images on an OpenCL device
+.SH SYNOPSIS
+.B edcl
+[\fIoptions\fR] \fB\-m\fR \fBRGB\fR|\fBMS\fR|\fIfile.edcl\fR \fB\-i\fR \fIimage\fR [\fB\-i\fR \fIimage\fR] [\fB\-q\fR \fIquestion\fR]
+.br
+.B edcl info
+[\fB\-\-json\fR]
+.br
+.B edcl fetch
+\fIvariant\fR
+.br
+.B edcl convert
+\fIdir\fR \fIout.edcl\fR [\fB\-w\fR \fIweights\fR]
+.br
+.B edcl selftest
+.br
+.B edcl \-\-bench \-m \fIvariant\fR
+.SH DESCRIPTION
+.B edcl
+runs the EarthDial vision-language model (InternViT-300M image encoder and
+Phi-3-mini language model) on an OpenCL device through
+.BR libedcl (3).
+It reads an image with GDAL, preprocesses it as EarthDial does (dynamic
+448 x 448 tiles for RGB, per-band normalisation and band groups for
+multispectral input), and answers a question: a caption, a land cover
+class, a visual question, a change description between two dates, or
+object boxes. Boxes are mapped back to image pixels and, for a
+georeferenced image, to map and WGS84 coordinates (\fB\-f geojson\fR).
+.PP
+The first run of a variant downloads its weights from Hugging Face
+(anonymous HTTPS, no telemetry) into
+\fI$HOME/models/earthdial/EarthDial_4B_<variant>/\fR and converts them to
+an \fB.edcl\fR file; later runs make no network access.
+.SH OPTIONS
+.SS Model and device
+.TP
+\fB\-m\fR, \fB\-\-model\fR \fIV\fR
+\fBRGB\fR, \fBMS\fR, \fBMethane_UHI\fR or the path of an \fB.edcl\fR file.
+.TP
+\fB\-w\fR, \fB\-\-weights\fR \fIW\fR
+Language model weights: \fBq8\fR (default), \fBq4\fR or \fBbf16\fR (the
+original values).
+.TP
+\fB\-d\fR, \fB\-\-device\fR \fID\fR
+\fIP\fR:\fID\fR platform and device indices, or part of the platform or
+device name. Default: \fB$EDCL_DEVICE\fR, else the first GPU.
+.TP
+\fB\-\-profile\fR \fIP\fR
+\fBauto\fR (default), \fBcpu\fR, \fBigpu\fR, \fBdgpu\fR or \fBegpu\fR. The
+profile selects kernels, buffer placement and transfers; \fBauto\fR
+derives it from the device type and whether it shares host memory. A
+forced profile that the device cannot run is an error.
+.TP
+\fB\-\-precision\fR \fIP\fR
+\fBfp16\fR (key/value cache stored as half, default) or \fBfp32\fR.
+.TP
+\fB\-\-models\-dir\fR \fIDIR\fR
+Weights folder (default \fB$EDCL_MODELS\fR, else
+\fI$HOME/models/earthdial\fR).
+.TP
+\fB\-\-no\-download\fR
+Fail instead of fetching missing weights.
+.TP
+\fB\-\-max\-context\fR \fIN\fR
+Preallocate the key/value cache for \fIN\fR tokens.
+.SS Image
+.TP
+\fB\-i\fR, \fB\-\-image\fR \fIFILE\fR
+Image read with GDAL. Give it twice for change detection (pre, then post).
+.TP
+\fB\-b\fR, \fB\-\-bands\fR \fILIST\fR
+1-based band list, e.g. \fB4,3,2\fR.
+.TP
+\fB\-\-norm\fR \fIN\fR
+\fBauto\fR (ImageNet for 1 or 3 bands), \fBimagenet\fR, \fBs2_l2a\fR (12
+Sentinel-2 bands), \fBs2_norm\fR, \fBl8_norm\fR, \fBrgbm_norm\fR,
+\fBtree_norm\fR or \fBs1\fR. Multispectral input requires an explicit
+choice.
+.TP
+\fB\-\-stretch\fR \fIS\fR
+8-bit conversion of RGB input: \fBauto\fR (none for Byte data, 2\-98
+percentiles otherwise), \fBnone\fR, \fBminmax\fR or \fILO\fR,\fIHI\fR
+percentiles.
+.TP
+\fB\-\-tiling\fR \fIT\fR
+\fBdynamic\fR (up to \fB\-\-max\-tiles\fR tiles plus a thumbnail, default)
+or \fBsingle\fR (one 448 x 448 resize).
+.TP
+\fB\-\-max\-tiles\fR \fIN\fR
+1\-12 (default 6).
+.TP
+\fB\-\-pool\fR \fIP\fR
+Fusion of multispectral band groups: \fBbilinear\fR (default),
+\fBaverage\fR, \fBsum\fR or \fBmax\fR.
+.TP
+\fB\-\-uhi\-resize\fR
+Multispectral: bilinear resize before normalisation (urban heat island
+data).
+.SS Question
+.TP
+\fB\-t\fR, \fB\-\-task\fR \fIT\fR
+Preset prompt in EarthDial's evaluation wording: \fBcaption\fR,
+\fBgrounding\fR, \fBrefer\fR, \fBidentify\fR, \fBclassify\fR, \fBvqa\fR,
+\fBchangedet\fR, \fBtreeclassify\fR or \fBuhi\fR.
+.TP
+\fB\-s\fR, \fB\-\-sensor\fR \fIS\fR
+Sensor token without brackets (default derived from \fB\-\-norm\fR).
+.TP
+\fB\-q\fR, \fB\-\-question\fR \fITEXT\fR
+The question, or the object to find for \fBrefer\fR. Without \fB\-q\fR,
+\fB\-t\fR or \fB\-\-chat\fR, \fBedcl\fR runs the \fBcaption\fR task.
+.TP
+\fB\-\-chat\fR
+Read further questions from standard input, one per line, reusing the
+conversation and its key/value cache.
+.SS Generation
+.TP
+\fB\-\-max\-new\-tokens\fR \fIN\fR
+Default 100.
+.TP
+\fB\-\-min\-new\-tokens\fR \fIN\fR
+Default 1.
+.TP
+\fB\-\-beams\fR \fIK\fR
+1 for greedy decoding (default), 5 as the authors' evaluation.
+.TP
+\fB\-\-length\-penalty\fR \fIX\fR
+Beam search length penalty (default 1).
+.TP
+\fB\-\-temperature\fR \fIX\fR
+Sample when above 0, with \fB\-\-top\-p\fR \fIX\fR, \fB\-\-top\-k\fR \fIN\fR
+(default 50) and \fB\-\-seed\fR \fIN\fR.
+.TP
+\fB\-\-box\-scale\fR \fIX\fR
+Coordinate range of the boxes the model writes (default 100).
+.SS Output
+.TP
+\fB\-f\fR, \fB\-\-format\fR \fIF\fR
+\fBtext\fR (default), \fBjson\fR (answer, tokens, timings, device,
+profile, tiles, boxes) or \fBgeojson\fR (boxes as polygons).
+.TP
+\fB\-o\fR, \fB\-\-output\fR \fIFILE\fR
+Write the result to \fIFILE\fR.
+.TP
+\fB\-\-stream\fR
+Print tokens as they are generated.
+.TP
+\fB\-v\fR, \fB\-\-verbose\fR
+More messages on standard error; repeat for more detail.
+.TP
+\fB\-\-no\-metamonitor\fR
+Do not report progress to MetaMonitor.
+.SS Other
+.TP
+\fB\-\-list\-devices\fR
+List the OpenCL platforms and devices.
+.TP
+\fB\-\-bench\fR
+Synthetic timing of the image encoder, prefill and decode.
+.TP
+\fB\-\-version\fR, \fB\-h\fR, \fB\-\-help\fR
+.SH SUBCOMMANDS
+.TP
+\fBinfo\fR [\fB\-\-json\fR]
+Version, devices, models folder and the state of each variant (present,
+unconverted, missing).
+.TP
+\fBfetch\fR \fIvariant\fR
+Download a variant without running it.
+.TP
+\fBconvert\fR \fIdir\fR \fIout.edcl\fR
+Convert a Hugging Face checkpoint directory.
+.TP
+\fBselftest\fR
+Build the kernels on the selected device.
+.SH ENVIRONMENT
+.TP
+.B EDCL_DEVICE
+Default device selection.
+.TP
+.B EDCL_PROFILE
+Default profile.
+.TP
+.B EDCL_MODELS
+Models folder.
+.TP
+.B EDCL_OFFLINE
+When 1, never download.
+.TP
+.B EDCL_PROFILE_KERNELS
+When 1, print a per-kernel table (calls, seconds, GFLOP/s, GB/s) on exit.
+.TP
+.B EDCL_BLAS
+When 0, the \fBcpu\fR profile runs prefill on the OpenCL kernels instead of
+the host BLAS.
+.TP
+.BR OPENBLAS_NUM_THREADS ", " OMP_NUM_THREADS
+Threads of the host BLAS in the \fBcpu\fR profile (default: one per
+physical core).
+.TP
+.B METAMONITOR_SPOOL
+MetaMonitor slot folder (default \fI$XDG_RUNTIME_DIR/metamonitor/slots\fR);
+see https://github.com/YannChemin/MetaMonitor.
+.SH EXIT STATUS
+0 on success, 1 on any error, with the message on standard error.
+.SH EXAMPLES
+.nf
+edcl \-m RGB \-i scene.tif \-t caption
+edcl \-m RGB \-i scene.tif \-t refer \-q "the airplane" \-f geojson \-o boxes.geojson
+edcl \-m MS \-i s2.tif \-b 1,2,3,4,5,6,7,8,9,10,12,13 \-\-norm s2_l2a \-t classify
+edcl \-m RGB \-i pre.tif \-i post.tif \-t changedet
+.fi
+.SH SEE ALSO
+.BR edcl\-convert (1),
+.BR libedcl (3)
+.SH AUTHORS
+Yann Chemin. EarthDial is by Akshay Dudhane et al. (CVPR 2025).

@@ -1,0 +1,88 @@
+Source: edcl
+Section: science
+Priority: optional
+Maintainer: Yann Chemin <dr.yann.chemin@gmail.com>
+Build-Depends: debhelper-compat (= 13),
+               cmake,
+               ocl-icd-opencl-dev | opencl-dev,
+               opencl-c-headers,
+               libgdal-dev,
+               libcurl4-openssl-dev | libcurl-dev,
+               libopenblas-dev | libblas-dev,
+               pkgconf,
+               dh-python,
+               python3-all,
+               python3-numpy
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+Homepage: https://github.com/YannChemin/earthdial_opencl
+Vcs-Git: https://github.com/YannChemin/earthdial_opencl.git
+Vcs-Browser: https://github.com/YannChemin/earthdial_opencl
+Testsuite: autopkgtest
+
+Package: libedcl0
+Section: libs
+Architecture: any
+Multi-Arch: same
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Recommends: intel-opencl-icd | mesa-opencl-icd | pocl-opencl-icd | opencl-icd
+Description: EarthDial remote sensing vision-language model with OpenCL - library
+ libedcl runs EarthDial (InternViT-300M image encoder and Phi-3-mini
+ language model, 4 billion parameters) on any OpenCL 1.2 device:
+ integrated, discrete and external GPUs, and CPUs through PoCL. It
+ captions remote sensing images, classifies land cover, answers questions,
+ describes changes between two dates and finds objects as boxes, from RGB,
+ multispectral (Sentinel-2, Landsat-8) and SAR input.
+ .
+ Images are read through GDAL with their georeferencing, so boxes come out
+ in map and WGS84 coordinates. The weights are not packaged: the first run
+ downloads them from Hugging Face and converts them; later runs work
+ offline.
+ .
+ This package contains the shared library.
+
+Package: libedcl-dev
+Section: libdevel
+Architecture: any
+Multi-Arch: same
+Depends: libedcl0 (= ${binary:Version}), ${misc:Depends}
+Description: EarthDial remote sensing vision-language model with OpenCL - development files
+ libedcl runs the EarthDial vision-language model on any OpenCL 1.2 device
+ and answers questions about remote sensing images.
+ .
+ This package contains the header, the pkg-config file, the CMake package
+ configuration (target edcl::edcl) and the libedcl(3) manual page.
+
+Package: edcl
+Section: science
+Architecture: any
+Multi-Arch: foreign
+Depends: ${shlibs:Depends}, ${misc:Depends}
+Description: EarthDial remote sensing vision-language model with OpenCL - command-line tool
+ edcl asks EarthDial questions about any GDAL raster (captions, land cover,
+ visual questions, change detection, object boxes) and prints the answer
+ as text, JSON for programs and language models, or GeoJSON for GIS. It
+ also benchmarks the device and manages the downloaded weights.
+
+Package: python3-edcl
+Section: python
+Architecture: all
+Depends: libedcl0 (>= ${source:Version}), libedcl0 (<< ${source:Version}.1~),
+         python3-numpy, ${python3:Depends}, ${misc:Depends}
+Description: EarthDial remote sensing vision-language model with OpenCL - Python module
+ libedcl runs the EarthDial vision-language model on any OpenCL 1.2 device
+ and answers questions about remote sensing images.
+ .
+ This package contains the Python 3 module edcl, which calls the library
+ through ctypes: no PyTorch is needed. Images come from files or numpy
+ arrays; answers come back as dictionaries, with streaming of the tokens.
+
+Package: edcl-convert
+Section: science
+Architecture: all
+Depends: python3-numpy, ${python3:Depends}, ${misc:Depends}
+Suggests: edcl
+Description: EarthDial remote sensing vision-language model with OpenCL - reference converter
+ edcl-convert converts an EarthDial Hugging Face checkpoint into the .edcl
+ file that libedcl loads. It is the numpy reference implementation of the
+ conversion the library performs itself on the first run, used to test it.

@@ -1,0 +1,104 @@
+.\" SPDX-License-Identifier: Unlicense
+.TH LIBEDCL 3 "December 2026" "edcl 0.1.0" "Library Functions Manual"
+.SH NAME
+libedcl \- EarthDial vision-language inference on OpenCL devices
+.SH SYNOPSIS
+.nf
+.B #include <edcl.h>
+.PP
+Link with \fI\-ledcl\fR (\fBpkg\-config \-\-cflags \-\-libs edcl\fR, or
+\fBfind_package(edcl)\fR and the target \fBedcl::edcl\fR in CMake).
+.fi
+.SH DESCRIPTION
+.B libedcl
+runs the EarthDial models (InternViT-300M, pixel shuffle, MLP projector,
+Phi-3-mini) on any OpenCL 1.2 device. All objects are opaque handles;
+every call that can fail takes a \fIchar *err, size_t errlen\fR buffer and
+returns a negative \fBEDCL_E*\fR code (or NULL). The library keeps no
+global state, prints nothing on standard output and never exits; two
+contexts may be used from two threads.
+.SS Versions
+\fBedcl_version\fR() returns the version string;
+\fBedcl_abi_version\fR() the ABI number, which changes with the SONAME.
+.SS Context
+\fBedcl_ctx_options_default\fR(), then \fBedcl_ctx_create\fR() selects a
+device (\fIdevice\fR, \fB$EDCL_DEVICE\fR, else the first GPU), derives a
+profile (\fBEDCL_PROFILE_CPU\fR, \fB_IGPU\fR, \fB_DGPU\fR, \fB_EGPU\fR) and
+builds the kernels. \fBedcl_ctx_profile_reason\fR() explains the choice.
+Progress and log callbacks are set in the options; MetaMonitor reporting
+is on unless \fImetamonitor\fR is 0.
+.SS Weights
+\fBedcl_weights_status\fR() tells whether a variant is present,
+unconverted or missing in \fBedcl_default_models_dir\fR();
+\fBedcl_fetch\fR() downloads it (refused when \fBEDCL_OFFLINE=1\fR) and
+\fBedcl_convert\fR() writes an \fB.edcl\fR file. \fBedcl_model_load\fR()
+does both on demand unless \fIdownload\fR is 0.
+.SS Images
+\fBedcl_image_read\fR() reads a GDAL raster with a band list,
+normalisation preset, stretch and tiling;
+\fBedcl_image_from_array\fR() takes caller memory (BSQ or BIP; u8, u16,
+i16 or f32). Georeferencing is kept for the boxes.
+.SS Chat
+\fBedcl_session_create\fR() starts a conversation that keeps its history
+and key/value cache; \fBedcl_chat\fR() asks a question about images
+(first turn) and returns an answer whose text, JSON, boxes and GeoJSON
+are read with \fBedcl_answer_text\fR(), \fBedcl_answer_json\fR(),
+\fBedcl_answer_boxes\fR() and \fBedcl_answer_geojson\fR().
+\fBedcl_gen_options\fR selects greedy decoding, beam search or sampling,
+and \fIon_token\fR streams the pieces.
+.SH EXAMPLE
+.nf
+#include <stdio.h>
+#include <edcl.h>
+
+int main(int argc, char **argv)
+{
+    char err[512];
+    edcl_ctx_options co;
+    edcl_model_options mo;
+    edcl_read_options ro;
+    edcl_gen_options go;
+    edcl_ctx *ctx;
+    edcl_model *m;
+    edcl_image *img;
+    edcl_session *s;
+    edcl_answer *a;
+
+    if (argc != 2)
+        return fprintf(stderr, "usage: %s image.tif\\n", argv[0]), 2;
+    edcl_ctx_options_default(&co);
+    if (!(ctx = edcl_ctx_create(&co, err, sizeof(err))))
+        return fprintf(stderr, "%s\\n", err), 1;
+    edcl_model_options_default(&mo);
+    if (!(m = edcl_model_load(ctx, "RGB", &mo, err, sizeof(err))))
+        return fprintf(stderr, "%s\\n", err), 1;
+    edcl_read_options_default(&ro);
+    if (edcl_image_read(argv[1], &ro, &img, err, sizeof(err)) < 0)
+        return fprintf(stderr, "%s\\n", err), 1;
+    s = edcl_session_create(m, err, sizeof(err));
+    edcl_gen_options_default(&go);
+    if (edcl_chat(s, &img, 1, "Describe the image.", &go, &a, err,
+                  sizeof(err)) < 0)
+        return fprintf(stderr, "%s\\n", err), 1;
+    puts(edcl_answer_text(a));
+    edcl_answer_free(a);
+    edcl_session_free(s);
+    edcl_image_free(img);
+    edcl_model_free(m);
+    edcl_ctx_destroy(ctx);
+    return 0;
+}
+.fi
+.SH ENVIRONMENT
+\fBEDCL_DEVICE\fR, \fBEDCL_PROFILE\fR, \fBEDCL_MODELS\fR,
+\fBEDCL_OFFLINE\fR, \fBEDCL_PROFILE_KERNELS\fR (per-kernel table on
+standard error when the context is destroyed), \fBEDCL_BLAS\fR (0: no host
+BLAS in the \fBcpu\fR profile), \fBOPENBLAS_NUM_THREADS\fR and
+\fBOMP_NUM_THREADS\fR (host BLAS threads, default one per physical core;
+the library sets them around each product and restores the caller's),
+\fBMETAMONITOR_SPOOL\fR.
+.SH SEE ALSO
+.BR edcl (1),
+.BR edcl\-convert (1)
+.SH AUTHORS
+Yann Chemin.
