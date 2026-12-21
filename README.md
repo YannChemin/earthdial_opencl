@@ -201,6 +201,38 @@ against 170-214 with 16. The thread counts are set around each product
 and restored afterwards, so a host program keeps its own. Decode on the
 CPU (1.2-1.6 tokens/s) still runs the OpenCL kernels.
 
+### Against PyTorch on the same CPU
+
+On 20 December 2026 the same single-tile caption ran on the Ryzen 9 3950X.
+The prompt was 338 tokens, decoding was greedy and each answer was 43
+tokens. Every run was pinned to 4 physical cores (`taskset -c 0-3`, 4
+threads) on an otherwise idle desktop on mains power, and started only
+after 5 minutes at idle temperature. The PyTorch reference is EarthDial's
+own `InternVLChatModel`, run with transformers 4.37.2, torch 2.6 (Debian)
+and bf16 weights. It was given the same pixels and prompt ids as edcl.
+
+| Run | ViT and projector | Prefill | Decode | Total |
+|---|---|---|---|---|
+| PyTorch, bf16 | 60.8 s | 80.1 s | 3.0 tokens/s | 154.8 s |
+| edcl on PoCL, `cpu` profile, bf16 weights | 13.4 s | 12.3 s | 2.9 tokens/s | 40.5 s |
+| edcl on PoCL, `cpu` profile, q8 weights | 13.7 s | 12.5 s | 1.5 tokens/s | 55.4 s |
+| edcl, Radeon Pro WX 7100 (`dgpu`), bf16 weights | 0.5 s | 1.3 s | 8.0 tokens/s | 7.3 s |
+
+The Radeon run comes from `tests/dbg_dump`, which also copied the
+debugging tensors back to the host, so its times are slight overestimates.
+The PyTorch timing script is `tests/pytorch_time.py`.
+
+- **Speed:** on the CPU, edcl runs the image and prompt stages 4.5 to 6.5
+  times faster than PyTorch, and decodes at the same speed with bf16
+  weights.
+- **Weight format on a CPU:** q8 decodes at half the speed of bf16 there,
+  so bf16 is the better choice on a CPU. The q8 default suits GPUs, whose
+  decode is bound by memory bandwidth.
+- **Tokens:** the three edcl runs gave identical tokens. PyTorch in bf16
+  differed in one token, a box coordinate of 43 instead of 47, because it
+  also computes in bf16, whereas edcl computes in fp32 from bf16 weights.
+  edcl's agreement with fp32 PyTorch is given under Fidelity.
+
 ## Fidelity
 
 The port reproduces EarthDial's Python inference, transformers 4.37.2 and
@@ -221,6 +253,7 @@ Tests:
 - `python/tests`: the Python module.
 - `tests/convert_test.py`: the C converter against the reference.
 - `tests/tokenizer_test.py` and `tests/preprocess_test.py`.
+- `tests/pytorch_time.py`: PyTorch CPU timing on a `dbg_dump` directory.
 - `tests/reference.py` and `tests/generate_reference.py`: the PyTorch
   comparisons. These need EarthDial's environment.
 - `ctest` runs the C and Python tests.
