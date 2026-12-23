@@ -215,3 +215,50 @@ def test_ms_pool(ed, tmp_path, G, pool):
     else:  # Upstream returns (values, indices); the values are what is meant.
         ref = torch.stack(t).max(0).values[0].numpy()
     assert np.abs(c - ref).max() < 1e-5
+
+
+CLASSIFICATION = (ED / "src/earthdial/eval/rs_classification/classification_test.py")
+
+
+def ds_collections():
+    """The evaluation dataset table, read from the EarthDial source."""
+    tree = ast.parse(CLASSIFICATION.read_text())
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and any(
+                getattr(t, "id", "") == "ds_collections" for t in node.targets):
+            return ast.literal_eval(node.value)
+    raise AssertionError("ds_collections not found")
+
+
+def test_bigearthnet_s2_pooling_typo():
+    """Settle TODO Section 2.4: which pooling does BigEarthNet S2 use?
+
+    The 'pooling' key of BigEarthNet_S2 is spelled 'po,oling' in
+    classification_test.py, so ClassificationDataset.__init__ takes its
+    default, 'average' -- not the 'bilinear' the other multispectral
+    datasets use, and not the value 'average' the typo was meant to give
+    (which is the same, so the typo is harmless for the result, but the
+    mechanism is what a reader has to know).
+
+    It is only reached for the multispectral branch of __getitem__: the
+    RGB datasets (AID, UCM, WHU_19, BigEarthNet_RGB) never call
+    sequential_vit_features and pass 'pooling': None. edcl's --pool
+    default stays 'bilinear', which is what dataloader.py (the training
+    path) uses for every MS dataset.
+    """
+    if not CLASSIFICATION.exists():
+        pytest.skip("the EarthDial source is missing")
+    ds = ds_collections()
+    ben = ds["BigEarthNet_S2"]
+    assert "pooling" not in ben and "po,oling" in ben
+    # The default of ClassificationDataset.__init__, as written upstream.
+    assert ben["po,oling"] == "average"
+    assert ben["normalization"] == "s2_l2a" and ben["bands"] == 12
+    # Every other multispectral dataset spells it, and asks for bilinear.
+    ms = {k: v.get("pooling") for k, v in ds.items() if "bands" in v}
+    assert ms == {"rs_LCZ_test": "bilinear", "TreeSatAI": "bilinear",
+                  "BigEarthNet_S2": None, "STARCOP_test": "bilinear",
+                  "UHI_test": "bilinear"}
+    # The RGB datasets have no pooling at all.
+    assert all(v.get("pooling") is None and "bands" not in v
+               for v in ds.values() if "bands" not in v)

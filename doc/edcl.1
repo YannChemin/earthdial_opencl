@@ -95,6 +95,14 @@ or \fBsingle\fR (one 448 x 448 resize).
 \fB\-\-pool\fR \fIP\fR
 Fusion of multispectral band groups: \fBbilinear\fR (default),
 \fBaverage\fR, \fBsum\fR or \fBmax\fR.
+The default is the one EarthDial's training path uses
+(\fItrain/dataloader.py\fR). Its classification evaluation differs for
+one dataset: the \fIpooling\fR key of \fBBigEarthNet_S2\fR is misspelled
+\fI'po,oling'\fR in \fIeval/rs_classification/classification_test.py\fR,
+so that evaluation falls back to the \fBaverage\fR default of
+\fIClassificationDataset\fR. Reproduce it with \fB\-\-pool average\fR
+when comparing with published BigEarthNet S2 numbers; see the
+\fBCaveats\fR section.
 .TP
 \fB\-\-uhi\-resize\fR
 Multispectral: bilinear resize before normalisation (urban heat island
@@ -206,6 +214,35 @@ MetaMonitor slot folder (default \fI$XDG_RUNTIME_DIR/metamonitor/slots\fR);
 see https://github.com/YannChemin/MetaMonitor.
 .SH EXIT STATUS
 0 on success, 1 on any error, with the message on standard error.
+.SH CAVEATS
+.TP
+Band order
+is not detected: it is the order of the bands of the file, and a
+normalisation preset expects a fixed one (Sentinel-2 has 12 bands here,
+without B10; Landsat-8 has 8, whose last three statistics repeat). A
+band count that does not match the preset is an error, not a guess.
+.TP
+BigEarthNet S2 pooling
+is \fBaverage\fR in EarthDial's classification evaluation and
+\fBbilinear\fR everywhere else. The \fIpooling\fR key of that dataset is
+misspelled \fI'po,oling'\fR in the evaluation script, so the code falls
+back to the \fIaverage\fR default of \fIClassificationDataset\fR.
+\fB\-\-pool\fR defaults to \fBbilinear\fR, the training path; pass
+\fB\-\-pool average\fR to match published BigEarthNet S2 numbers.
+.TP
+Box coordinates
+are in \fB0..100\fR over the whole image (the GeoChat convention), not
+in pixels of the 448 grid; \fB\-\-box\-scale\fR changes the range.
+.TP
+Licence of the RGB weights
+is unclear: \fBEarthDial_4B_MS\fR is tagged Apache-2.0 on Hugging Face,
+\fBEarthDial_4B_RGB\fR carries no licence tag. Ask the authors before
+redistributing the weights or their results commercially.
+.TP
+Methane_UHI
+has not been run: its weights are not downloaded, so its tasks
+(\fBuhi\fR, and the \fIl8_ms_30\fR and \fIhyper_rgb_3\fR sensors) are
+untested.
 .SH EXAMPLES
 .nf
 edcl \-m RGB \-i scene.tif \-t caption
