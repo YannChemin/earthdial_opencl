@@ -268,6 +268,23 @@ Tests:
   `EarthDial_4B_RGB` carries no licence tag, so check with the authors
   before redistributing the weights or their results commercially.
 
+## Caveats
+
+- **Band order** is not detected: it is the order in the file, and a
+  normalisation preset expects a fixed one (Sentinel-2 has 12 bands here,
+  without B10). A band count that does not match the preset is an error.
+- **BigEarthNet S2 pooling** is `average` in EarthDial's classification
+  evaluation and `bilinear` everywhere else: the `pooling` key of that
+  dataset is misspelled `'po,oling'` in the evaluation script, so the code
+  falls back to the `average` default. `--pool` keeps the `bilinear`
+  default of the training path; pass `--pool average` to compare with
+  published BigEarthNet S2 numbers.
+- **Box coordinates** are in 0..100 over the whole image (the GeoChat
+  convention), not pixels of the 448 grid; `--box-scale` changes it.
+- **Methane_UHI** has not been run: its weights are not downloaded, so
+  its tasks (`uhi`, and the `l8_ms_30` and `hyper_rgb_3` sensors) are
+  untested.
+
 Progress is also reported to
 [MetaMonitor](https://github.com/YannChemin/MetaMonitor) (`--no-metamonitor`
 or `metamonitor=False` turns it off).
